@@ -15,6 +15,13 @@
 <meta property="og:description" content="Fisioterapia online para todo o Brasil e domiciliar em Santa Maria (RS) e São Bernardo do Campo (SP).">
 <meta property="og:url" content="https://jannmartins.github.io/minhafisioonline/">
 <meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://jannmartins.github.io/minhafisioonline/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Selo mf e a frase: Sua dor merece atenção. Seu movimento também.">
+<meta name="twitter:image" content="https://jannmartins.github.io/minhafisioonline/og.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..400&display=swap">
@@ -76,6 +83,8 @@ h2 em{font-style:italic;color:var(--r)}
 .mito p{margin:10px 0 0;font-weight:600;color:var(--v);line-height:1.45}
 .mito p::before{content:"✦ ";color:var(--r)}
 
+.dart{margin:0 auto;animation:bate 2.4s ease-in-out 1s infinite;transform-origin:50% 60%}
+@keyframes bate{0%,60%,100%{transform:scale(1)}10%{transform:scale(1.18)}20%{transform:scale(1)}30%{transform:scale(1.12)}}
 /* topo */
 .hero{background:var(--v);color:var(--l);padding:22px 22px 34px;position:relative;overflow:hidden;text-align:center}
 .marca{display:inline-flex;flex-direction:column;align-items:flex-end;line-height:1;color:var(--l);text-decoration:none;animation:sobe .9s .15s ease-out both}
@@ -292,7 +301,7 @@ footer small{font-size:14px;color:var(--s)}
 </section>
 
 <footer>
-<svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 88 C34 72 10 56 10 36 C10 16 38 12 50 32 C62 12 90 16 90 36 C90 56 66 72 50 88 Z" fill="#B07A4F" transform="rotate(-12 50 50)"/></svg>
+<svg class="dart" width="32" height="32" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 86 C34 70 10 54 10 34 C10 14 38 10 50 30 C62 10 90 14 90 34 C90 54 66 70 50 86 Z" fill="#B07A4F" transform="rotate(-12 50 50) translate(0 -4)"/></svg>
 <b>MINHA FISIO ONLINE</b>
 <small>Fisioterapia com cuidado individualizado, onde você estiver.</small>
 <small>Janaina Martins · Fisioterapeuta · CREFITO-3/255337-F</small>
